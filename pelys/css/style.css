@@ -1,0 +1,225 @@
+body {
+   background-color: #222;
+   font-family: Helvetica, sans-serif;
+   color: #FFF;
+}
+
+/*capçalera*/
+
+.cap {
+    background-color: black;
+    width: 100%;
+    height: 50px;
+    opacity: 50%;
+    position: fixed;
+    overflow: hidden;
+}
+
+.logo {
+    margin: 5px 20px 5px 20px;
+    height: 40px;
+    background-size: cover ;
+}
+
+ul {
+    display: inline;
+}
+
+li {
+    display: inline-block;
+    color: #FFF;
+    margin: 0px 2.5px ;
+    font-size: 20px;
+   
+}
+
+.xarxes {
+    margin-right: 5px;
+    display: inline-block;
+    float:right;
+    color: #FFF;
+    font-size: 20px;
+    line-height: 60px;
+}
+
+a:hover {
+    color: #FFF;
+}
+
+/*cos*/
+.cos {
+    margin-left: 20px;
+    
+}
+
+.apartat1 {
+    clear: both;
+}
+
+.documental1 {
+    line-height: 150px;
+    
+    font-size: 22px;
+    font-weight: 700;
+    
+}
+
+.documental {
+    width: 175px; 
+    float: left;
+    margin: 0px 10px 5px 10px;
+}
+.documental:hover {
+    opacity:50%;
+}
+
+.foto1 {
+    background-image: url(../img/1982Koyaanisqatsi.jpg);
+    background-size: cover;
+    width: 175px;
+    height: 260px;
+    border-radius: 5px;
+}
+
+.foto2 {
+    background-image: url(../img/2004YTuQueSabes.jpg);
+    background-size: cover;
+    width: 175px;
+    height: 260px;
+    border-radius: 5px;
+}
+
+.foto3 {
+    background-image: url(../img/2005Earthlings.jpg);
+    background-size: cover;
+    width: 175px;
+    height: 260px;
+    border-radius: 5px;
+}
+
+.foto4 {
+    background-image: url(../img/2007Helvetica.jpg);
+    background-size: cover;
+    width: 175px;
+    height: 260px;
+    border-radius: 5px;
+}
+
+.foto5 {
+    background-image: url(../img/2007Sicko.jpg);
+    background-size: cover;
+    width: 175px;
+    height: 260px;
+    border-radius: 5px;
+}
+
+.foto6 {
+    background-image: url(../img/2008Zeitgeist2.jpg);
+    background-size: cover;
+    width: 175px;
+    height: 260px;
+    border-radius: 5px;
+}
+
+.foto7 {
+    background-image: url(../img/2009ArtAndCopy.jpg);
+    background-size: cover;
+    width: 175px;
+    height: 260px;
+    border-radius: 5px;
+}
+
+.foto8 {
+    background-image: url(../img/2009Home.jpg);
+    background-size: cover;
+    width: 175px;
+    height: 260px;
+    border-radius: 5px;
+}
+
+.foto9 {
+    background-image: url(../img/2009RipARemixManifesto.jpg);
+    background-size: cover;
+    width: 175px;
+    height: 260px;
+    border-radius: 5px;
+}
+
+.foto10 {
+    background-image: url(../img/2010ComprarTirarComprar.jpg);
+    background-size: cover;
+    width: 175px;
+    height: 260px;
+    border-radius: 5px;
+}
+
+.foto11 {
+    background-image: url(../img/2010InsideJob.jpg);
+    background-size: cover;
+    width: 175px;
+    height: 260px;
+    border-radius: 5px;
+}
+
+.foto12 {
+    background-image: url(../img/2011LaDoctrinaDeShock.jpg);
+    background-size: cover;
+    width: 175px;
+    height: 260px;
+    border-radius: 5px;
+    filter: grayscale(100%);
+}
+
+.foto13 {
+    background-image: url(../img/2012SearchingForSugarMan.jpg);
+    background-size: cover;
+    width: 175px;
+    height: 260px;
+    border-radius: 5px;
+    filter: grayscale(100%);
+}
+.foto14 {
+    background-image: url(../img/2012TheActOfKilling.jpg);
+    background-size: cover;
+    width: 175px;
+    height: 260px;
+    border-radius: 5px;
+    filter: grayscale(100%);
+}
+
+.foto15 {
+    background-image: url(../img/2013ElEspirituDel45.jpg);
+    background-size: cover;
+    width: 175px;
+    height: 260px;
+    border-radius: 5px;
+    filter: grayscale(100%);
+}
+
+.foto {
+    background-color: tomato;
+    background-size: cover;
+    width: 175px;
+    height: 260px;
+    border-radius: 5px;
+}
+
+.titol {
+    color: #CCC;
+    font-size: 14px;
+    margin-bottom: 15px;
+    
+}
+
+.any {
+    color: #CCC;
+    font-size: 11px;
+    float: left;
+}   
+
+.tipus {
+    color: #CCC;
+    font-size: 11px;
+    float: right;
+
+}

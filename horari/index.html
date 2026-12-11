@@ -1,0 +1,89 @@
+<html>
+    <head>
+        <title>
+            Horari
+        </title>
+        <style>
+            selector {propietat: valor;}
+            body {  background:white;
+                    font-family:Arial, Helvetica, sans-serif;}
+
+            tr {    height: 40px;}
+            td {    background: transparent; 
+                    width: 150px; 
+                    text-align: center;}
+
+            td:hover{ opacity: 50%;}
+            th:hover{ opacity: 50%;color: blue}
+
+            th {    background: gainsboro; 
+                    color:whitesmoke;}
+                
+            table { border: 1px black solid;
+                    margin: auto;}
+
+            .web {  background: violet;}
+            .digi { background: blue;}
+            .market{background: greenyellow;}
+            .ipo {  background: blueviolet;}
+            .video{ background: brown;}
+            .protip{background: gray;}
+            .tut{   background: orange;}
+
+        </style>
+    </head>
+    <body>
+        <table>
+            <tr>
+                <th></th>
+                <th>Dilluns</th>
+                <th>Dimarts</th>
+                <th>Dimecres</th>
+                <th>Dijous</th>
+                <th>Divendres</th>
+            </tr>
+            <tr>
+                <th>15:00-16:00</th>
+                <td class="digi">Digitalització</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td  rowspan="2" class="video">Optativa video</td>
+            </tr>
+            <tr>
+                <th>16:00-17:00</th>
+                <td rowspan="2" class="Market">Marketing</td>
+                <td class="Market">marketing</td>
+                <td rowspan="2" class="web">Web</td>
+                <td class="protip">Prototipat</td>
+            </tr>
+            <tr>
+                <th>17:00-18:00</th>
+                <td class="video">Optativa video</td>
+                <td class="tut">Tutoria</td>
+                <td class="web">web</td>
+            </tr>
+            <tr>
+                <th>18:00-18:30</th>
+                <th colspan="5">PATI</th>
+            </tr>
+            <tr>
+                <th>18:30-19:30</th>
+                <td rowspan="2" class="ipo">IPO 2</td>
+                <td rowspan="2" class="web">Web</td>
+                <td rowspan="2" class="web">Web</td>
+                <td rowspan="2" class="protip">Prototipat</td>
+                <td rowspan="2" class="web">Web</td>
+            </tr>
+            <tr>
+                <th>19:30-20:30</th>
+                
+            </tr>
+
+
+
+
+        </table>
+    </body>
+
+</html>
